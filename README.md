@@ -6,7 +6,14 @@
 
 </div>
 
-Premium, responsive studio website for QuantumX Labs. The frontend is a Vite + React single-page experience with hash-style section navigation, reusable visual primitives, reduced-motion support, and a lightweight Express API starter for contact inquiries.
+### Research. Engineer. Innovate. Evolve.
+
+QuantumX Labs is an independent technology research and development initiative focused on exploring emerging technologies, engineering intelligent solutions, and building next-generation digital products.
+
+We operate at the intersection of software engineering, artificial intelligence, cybersecurity, cloud computing, and experimental research.
+Our mission is to transform innovative ideas into practical, scalable, and impactful technological solutions. We design and develop intelligent applications, AI-powered platforms, developer tools, automation systems, security solutions, and open-source projects that address real-world challenges.
+We believe in continuous experimentation, collaborative engineering, open-source contributions, and pushing the boundaries of what's technologically possible.
+
 
 ## Run locally
 
