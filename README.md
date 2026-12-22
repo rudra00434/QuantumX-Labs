@@ -1,2 +1,0 @@
-# QuantumX-Labs
-Official Website 
