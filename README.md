@@ -1,4 +1,10 @@
-# QuantumX Labs
+<div align="center">
+
+# QuantumX Labs 
+
+<img width="500" height="500" alt="quantumx_labs_logo_under_1mb" src="https://github.com/user-attachments/assets/3b766dfb-2799-499e-9155-ad4f87b5d88e" />
+
+</div>
 
 Premium, responsive studio website for QuantumX Labs. The frontend is a Vite + React single-page experience with hash-style section navigation, reusable visual primitives, reduced-motion support, and a lightweight Express API starter for contact inquiries.
 
