@@ -2,7 +2,7 @@
 
 # QuantumX Labs 
 
-<img width="500" height="500" alt="quantumx_labs_logo_under_1mb" src="https://github.com/user-attachments/assets/3b766dfb-2799-499e-9155-ad4f87b5d88e" />
+<video src="https://github.com/user-attachments/assets/aa98001c-3b4a-4a33-ae4a-efe886329588" controls="controls" style="max-width: 1000px;"> </video>
 
 </div>
 
