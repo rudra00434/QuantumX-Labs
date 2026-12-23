@@ -2,16 +2,15 @@
 
 # QuantumX Labs 
 
-
-
-https://github.com/user-attachments/assets/f844a16b-8849-4e35-843b-b7237d29e555
+https://github.com/user-attachments/assets/b1467fff-2c66-4782-b2a0-7a400cbfdab1
 
 </div>
 
-### Research. Engineer. Innovate. Evolve.
+## Research. Engineer. Innovate. Evolve.
+<img width="1602" height="540" alt="quantumx-labs-logo-navbar" src="https://github.com/user-attachments/assets/4512ae3b-758f-4737-83a6-f8de51734bd2" />
 
-QuantumX Labs is an independent technology research and development initiative focused on exploring emerging technologies, engineering intelligent solutions, and building next-generation digital products.
-
+QuantumX Labs is an independent technology research and development initiative focused on exploring emerging technologies, 
+engineering intelligent solutions, and building next-generation digital products.
 We operate at the intersection of software engineering, artificial intelligence, cybersecurity, cloud computing, and experimental research.
 Our mission is to transform innovative ideas into practical, scalable, and impactful technological solutions. We design and develop intelligent applications, AI-powered platforms, developer tools, automation systems, security solutions, and open-source projects that address real-world challenges.
 We believe in continuous experimentation, collaborative engineering, open-source contributions, and pushing the boundaries of what's technologically possible.
